@@ -14,5 +14,79 @@
 </head>
 <body>
 
+<header class="site-header">
+  <nav class="main-nav" aria-label="Hauptnavigation">
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link">Start</a></li>
+      <li><a href="ueber-mich.html" class="nav-link">Über mich</a></li>
+      <li><a href="kontakt.html" class="nav-link" aria-current="page">Kontakt</a></li>
+    </ul>
+  </nav>
+  <button type="button" class="theme-toggle" aria-label="Dunkelmodus ein- oder ausschalten"></button>
+</header>
+
+<main>
+
+  <section class="contact">
+    <h1>Kontakt</h1>
+    <p class="contact-intro">Hast du Fragen zu meinem Projekt oder möchtest einen Kaffee mit mir trinken? Schreib mir!</p>
+
+    <div class="contact-layout">
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Dein Name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">E-Mail <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="name@beispiel.ch" autocomplete="email" required>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="subject">Betreff</label>
+          <input type="text" id="subject" name="subject" placeholder="Worum geht es?">
+        </div>
+
+        <div class="form-field">
+          <label for="message">Nachricht <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" placeholder="Deine Nachricht" required></textarea>
+        </div>
+
+        <button type="submit" class="button">Nachricht senden</button>
+
+        <p class="form-note">* Pflichtfeld<br>
+          Deine Daten werden nicht gespeichert – mehr dazu im <a href="ueber-mich.html#impressum">Impressum</a>.</p>
+      </form>
+
+      <!-- Schritt 3: Info-Spalte kommt hier hin -->
+    </div>
+  </section>
+
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <p class="footer-logo">
+      Bezzera
+      <span class="footer-logo-subtitle">Mitica</span>
+    </p>
+    <p class="footer-copy">© 2026 Rebecca Relling</p>
+  </div>
+
+  <nav class="footer-nav" aria-label="Footer-Navigation">
+    <ul class="footer-list">
+      <li><a href="ueber-mich.html">Über mich</a></li>
+      <li><a href="ueber-mich.html#impressum">Impressum</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</footer>
+
+
+
 </body>
 </html>
