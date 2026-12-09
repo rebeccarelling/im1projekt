@@ -35,6 +35,133 @@
         <p class="hero-text">Meine Espressomaschine für jeden Morgen. Klick dich durch und entdecke, was in ihr steckt.</p>
     </section>
 
+    <section class="machine" aria-labelledby="machine-title">
+        <h2 id="machine-title" class="visually-hidden">Die Maschine im Detail</h2>
+
+        <div class="machine-stage">
+            <img src="img/bezzera-mitica.png" alt="Espressomaschine Bezzera Mitica aus Chrom, Ansicht von vorne" class="machine-image" width="640" height="640">
+
+            <!-- Hotspots -->
+            <button type="button" class="hotspot hotspot-wassertank" aria-label="Wassertank" aria-controls="info-wassertank" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-schalter" aria-label="Ein/Aus-Schalter" aria-controls="info-schalter" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-display" aria-label="Temperaturdisplay" aria-controls="info-display" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-bruehgruppe" aria-label="Brühgruppe" aria-controls="info-bruehgruppe" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-dampflanze" aria-label="Dampflanze" aria-controls="info-dampflanze" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-siebtraeger" aria-label="Siebträger" aria-controls="info-siebtraeger" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-heisswasser" aria-label="Heisswasserlanze" aria-controls="info-heisswasser" aria-expanded="false"></button>
+            <button type="button" class="hotspot hotspot-tropfschale" aria-label="Tropfschale" aria-controls="info-tropfschale" aria-expanded="false"></button>
+
+            <!-- Info-Karten -->
+            <article class="info-card" id="info-wassertank" hidden>
+                <h3>Wassertank</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Grosser Tank mit hoher Füllmenge. Kein Wasseranschluss nötig.</dd>
+                    <dt>Contra</dt>
+                    <dd>Der Wasserstand ist von vorne nicht sichtbar.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Wenn man das Wasser vergisst nachzufüllen erhitzt die Maschine nicht, d.h. es gibt auch keinen Kaffee. ;)</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-schalter" hidden>
+                <h3>Ein/Aus-Schalter</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Einfacher, robuster Kippschalter, ganz ohne Menü.</dd>
+                    <dt>Contra</dt>
+                    <dd>Kein Timer, man muss sie jedes Mal von Hand einschalten.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Jeden Morgen zuerst den Schalter umlegen, sonst gibt's keinen Kaffee.</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-display" hidden>
+                <h3>Temperaturdisplay</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Zeigt die Temperatur genau an, so siehst du, wann die Maschine bereit ist.</dd>
+                    <dt>Contra</dt>
+                    <dd>Kleine Anzeige, die Ziffern sind aus Distanz schwer lesbar.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Manchmal schaltet die Anzeige einfach ab, ohne ersichtlichen Grund. Sehr mühsam.</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-bruehgruppe" hidden>
+                <h3>Brühgruppe</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Schweres Messing hält die Temperatur stabil, das ergibt einen gleichmässigen Espresso.</dd>
+                    <dt>Contra</dt>
+                    <dd>Wird sehr heiss, also Vorsicht beim Anfassen.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Ich verbrenne mich sehr oft daran. ;)</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-dampflanze" hidden>
+                <h3>Dampflanze</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Kräftiger Dampf für feinen Milchschaum.</dd>
+                    <dt>Contra</dt>
+                    <dd>Muss nach jedem Schäumen sofort gereinigt werden, sonst brennt die Milch an.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Sehr spassig, aber man darf nicht vergessen die Lanze zu reinigen, sonst brennt die Milch an.</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-siebtraeger" hidden>
+                <h3>Siebträger</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Gibt volle Kontrolle über Menge, Mahlgrad und Anpressen.</dd>
+                    <dt>Contra</dt>
+                    <dd>Muss nach jedem Kaffee ausgeklopft und gespült werden.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Es ist eine Spielerei, bis man weiss, wie die richtige Menge Kaffee richtig eingefüllt ist.</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-heisswasser" hidden>
+                <h3>Heisswasserlanze</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Sehr praktisch zum Vorwärmen von Tassen.</dd>
+                    <dt>Contra</dt>
+                    <dd>Braucht viel Wasser aus dem Tank, danach muss man schneller nachfüllen.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Super für Teewasser, aber danach ist der Tank schnell leer und macht mega Lärm. :/</dd>
+                </dl>
+            </article>
+
+            <article class="info-card" id="info-tropfschale" hidden>
+                <h3>Tropfschale</h3>
+                <button type="button" class="info-card-close" aria-label="Schliessen">×</button>
+                <dl>
+                    <dt>Pro</dt>
+                    <dd>Herausnehmbar, so lässt sie sich einfach leeren und reinigen.</dd>
+                    <dt>Contra</dt>
+                    <dd>Füllt sich schnell, vor allem durch das Spülen der Brühgruppe und das Ablassen von Dampf.</dd>
+                    <dt>Meine Erfahrung</dt>
+                    <dd>Man muss sie ständig leeren und putzen. Darauf habe ich oft keine Lust. ;)</dd>
+                </dl>
+            </article>
+        </div>
+
+        <p class="machine-hint">Klick auf die Punkte und entdecke die Details</p>
+    </section>
+
+
+
 </main>
 
 
