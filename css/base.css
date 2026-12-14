@@ -23,3 +23,50 @@
     font-display: swap;
 }
 
+/* ===== GRUNDEINSTELLUNGEN ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 1rem;          /* 16px */
+    line-height: 1.5;         /* 150 % */
+    letter-spacing: 0.12em;   /* 12 % */
+    color: var(--color-text-1);
+    background-color: var(--color-bg-1);
+}
+
+/* ===== ÜBERSCHRIFTEN ===== */
+h1,
+h2 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+h1 {
+    font-size: 4.5rem;        /* 72px */
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 3rem;          /* 48px */
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: 1.75rem;       /* 28px */
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+/* ===== BILDER ===== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
