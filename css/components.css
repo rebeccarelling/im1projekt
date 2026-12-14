@@ -1,0 +1,9 @@
+/* ===== ZURÜCK-LINK ===== */
+.back-link {
+    display: inline-flex;
+    gap: 8px;
+    justify-self: start;
+    color: var(--color-text-1);
+    text-decoration: none;
+}
+
