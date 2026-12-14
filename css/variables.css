@@ -1,0 +1,10 @@
+/* ===== FARBEN (Light Mode, aus Figma) ===== */
+:root {
+    --color-primary: #1E3F66;
+    --color-bg-1: #96B5D8;
+    --color-bg-2: #C9DAEC;
+    --color-text-1: #000000;
+    --color-text-2: #1E2B3A;
+    --color-accent: #FFFFFF;
+}
+
