@@ -37,3 +37,46 @@ document.addEventListener('keydown', function (event) {
     }
 });
 
+// ===== KONTAKT: POP-UP NACH DEM SENDEN =====
+const contactForm = document.querySelector('.contact-form');
+const dialog = document.getElementById('confirm-dialog');
+
+// Nur ausführen, wenn es Formular und Pop-up auf dieser Seite gibt
+if (contactForm && dialog) {
+    const steps = dialog.querySelectorAll('.dialog-step');
+    const closeButton = dialog.querySelector('.dialog-close');
+
+    // Zeigt nur den gewünschten Schritt, versteckt die anderen
+    function showStep(number) {
+        steps.forEach(function (step) {
+            step.hidden = step.dataset.step !== String(number);
+        });
+    }
+
+    // Formular wird abgeschickt
+    contactForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        showStep(1);
+        dialog.showModal();
+
+        setTimeout(function () {
+            showStep(2);
+        }, 600);
+
+        setTimeout(function () {
+            showStep(3);
+            closeButton.focus();
+        }, 1400);
+    });
+
+    // Klick auf «Schliessen»
+    closeButton.addEventListener('click', function () {
+        dialog.close();
+    });
+
+    // Wenn das Pop-up schliesst (Button oder Esc): Formular leeren
+    dialog.addEventListener('close', function () {
+        contactForm.reset();
+    });
+}
+
