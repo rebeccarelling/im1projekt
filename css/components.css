@@ -49,5 +49,31 @@
     background-color: var(--color-primary);
 }
 
+/* ===== FOOTER-LOGO ===== */
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 2.5rem;        /* 40px */
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.footer-logo-subtitle {
+    margin-top: -6px;
+    font-family: var(--font-body);
+    font-size: 0.8125rem;     /* 13px */
+    letter-spacing: 0.4em;    /* 40 % */
+}
+
+.footer-copy {
+    margin: 0;
+    font-size: 0.875rem;      /* 14px */
+    line-height: 1.4;
+    color: var(--color-text-2);
+}
+
 
 
