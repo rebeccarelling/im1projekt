@@ -127,5 +127,29 @@
     border-radius: 999px;
 }
 
+/* ===== HOTSPOTS ===== */
+.hotspot {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    background-color: var(--color-primary);
+    border: 3px solid var(--color-accent);
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+}
+
+/* Position = Mitte des Punktes, in % vom Bild (aus Figma berechnet) */
+.hotspot-wassertank  { left: 40.2%; top: 4.8%; }
+.hotspot-schalter    { left: 39.1%; top: 11.7%; }
+.hotspot-display     { left: 63.1%; top: 11.7%; }
+.hotspot-bruehgruppe { left: 51.1%; top: 23.1%; }
+.hotspot-dampflanze  { left: 15.9%; top: 35.9%; }
+.hotspot-siebtraeger { left: 44.8%; top: 48.6%; }
+.hotspot-heisswasser { left: 86.4%; top: 50%; }
+.hotspot-tropfschale { left: 34.1%; top: 75.2%; }
+
 
 
