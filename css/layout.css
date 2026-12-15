@@ -178,4 +178,67 @@
     margin-bottom: 8px;
 }
 
+/* ===== ÜBER MICH: WARUM DIE MITICA ===== */
+.why-mitica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 96px 80px;
+    text-align: center;
+    background-color: var(--color-bg-2);
+}
+
+.why-mitica h2 {
+    margin: 0;
+}
+
+.why-mitica p {
+    max-width: 720px;
+    margin: 0;
+    color: var(--color-text-2);
+}
+
+/* ===== ÜBER MICH: IMPRESSUM ===== */
+.imprint {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    padding: 96px 80px 160px;
+}
+
+.imprint h2 {
+    margin: 0;
+    font-size: 4rem;          /* 64px */
+    line-height: 1.1;
+}
+
+.imprint-box {
+    max-width: 904px;
+    padding: 48px;
+    background-color: var(--color-bg-2);
+    border-radius: 24px;
+}
+
+.imprint-box h3 {
+    margin: 40px 0 8px;
+    font-size: 1.125rem;      /* 18px */
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.imprint-box h3:first-child {
+    margin-top: 0;
+}
+
+.imprint-box address,
+.imprint-box p,
+.imprint-box ul {
+    margin: 0;
+    padding: 0;
+    font-style: normal;
+    color: var(--color-text-2);
+    list-style: none;
+}
+
 
