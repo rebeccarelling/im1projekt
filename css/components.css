@@ -151,6 +151,19 @@
 .hotspot-heisswasser { left: 86.4%; top: 50%; }
 .hotspot-tropfschale { left: 34.1%; top: 75.2%; }
 
+/* Hotspot: Hover, Tastatur-Fokus und geöffnet = Kaffeebohne */
+.hotspot:hover,
+.hotspot:focus-visible,
+.hotspot[aria-expanded="true"] {
+    width: 40px;
+    height: 43px;
+    background: url("../img/kaffeebohne.png") center / contain no-repeat;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
+}
+
 /* ===== INFO-KARTEN ===== */
 .info-card {
     position: absolute;
