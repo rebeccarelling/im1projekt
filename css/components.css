@@ -151,5 +151,67 @@
 .hotspot-heisswasser { left: 86.4%; top: 50%; }
 .hotspot-tropfschale { left: 34.1%; top: 75.2%; }
 
+/* ===== INFO-KARTEN ===== */
+.info-card {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 12px;
+    width: 340px;
+    padding: 24px;
+    background-color: var(--color-accent);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.info-card[hidden] {
+    display: none;
+}
+
+.info-card h3 {
+    margin: 0;
+    font-size: 1.125rem;      /* 18px */
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.info-card-close {
+    padding: 0;
+    font-size: 1.5rem;        /* 24px */
+    line-height: 1;
+    letter-spacing: 0;
+    color: var(--color-text-1);
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.info-card dl {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.info-card dt {
+    margin-top: 12px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-primary);
+}
+
+.info-card dt:first-child {
+    margin-top: 0;
+}
+
+.info-card dd {
+    margin: 4px 0 0;
+    font-size: 0.875rem;      /* 14px */
+    line-height: 1.4;
+    color: var(--color-text-2);
+}
+
 
 
