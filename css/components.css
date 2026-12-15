@@ -161,6 +161,11 @@
     border-radius: 999px;
 }
 
+.hint-mobile {
+    display: none;
+}
+
+
 /* ===== HOTSPOTS ===== */
 .hotspot {
     position: absolute;
@@ -521,6 +526,41 @@
 
     .nav-list .nav-link {
         font-size: 1.375rem;      /* 22px */
+    }
+}
+
+/* ===== RESPONSIVE: MASCHINE (bis 768px) ===== */
+@media (max-width: 768px) {
+    .machine-stage {
+        gap: 16px;
+        padding: 8px 0;
+    }
+
+    .hint-desktop {
+        display: none;
+    }
+
+    .hint-mobile {
+        display: inline;
+    }
+
+    .hotspot {
+        width: 24px;
+        height: 24px;
+        border-width: 2px;
+    }
+
+    .hotspot:hover,
+    .hotspot:focus-visible,
+    .hotspot[aria-expanded="true"] {
+        width: 30px;
+        height: 32px;
+    }
+
+    .info-card {
+        position: static;
+        order: 1;
+        width: 100%;
     }
 }
 
