@@ -26,8 +26,6 @@
 
 /* ===== HELL/DUNKEL-SCHALTER ===== */
 .theme-toggle {
-    grid-column: 3;
-    justify-self: end;
     position: relative;
     width: 60px;
     height: 32px;
@@ -48,6 +46,42 @@
     border-radius: 50%;
     background-color: var(--color-primary);
 }
+
+/* ===== BURGER-MENÜ ===== */
+.menu-toggle {
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    color: var(--color-text-1);
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.menu-close {
+    padding: 0;
+    font-size: 1.375rem;      /* 22px */
+    line-height: 1;
+    letter-spacing: 0;
+    color: var(--color-text-1);
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.header-logo,
+.menu-logo {
+    font-family: var(--font-heading);
+    font-size: 2.125rem;      /* 34px */
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: var(--color-text-1);
+    text-decoration: none;
+}
+
+
 
 /* ===== FOOTER-LOGO ===== */
 .footer-logo {
@@ -416,5 +450,78 @@
     color: var(--color-text-2);
 }
 
+/* ===== RESPONSIVE: HANDY (bis 768px) ===== */
+@media (max-width: 768px) {
+    .machine {
+        padding: 0 20px 64px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        margin-top: 0;
+    }
+}
+
+
+/* ===== RESPONSIVE: HEADER + MENÜ (bis 768px) ===== */
+@media (max-width: 768px) {
+    .site-header {
+        padding: 16px 20px;
+    }
+
+    .back-link {
+        display: none;
+    }
+
+    .header-logo {
+        display: block;
+        grid-column: 2;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .main-nav {
+        position: fixed;
+        top: 16px;
+        right: 20px;
+        left: 20px;
+        z-index: 10;
+        display: none;
+        flex-direction: column;
+        gap: 24px;
+        padding: 20px 24px 32px;
+        background-color: var(--color-bg-1);
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    }
+
+    .main-nav.is-open {
+        display: flex;
+    }
+
+    .menu-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-item-mobile {
+        display: block;
+    }
+
+    .nav-list .nav-link {
+        font-size: 1.375rem;      /* 22px */
+    }
+}
 
 

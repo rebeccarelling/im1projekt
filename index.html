@@ -15,14 +15,27 @@
 <body>
 
 <header class="site-header">
-    <nav class="main-nav" aria-label="Hauptnavigation">
+    <a href="index.html" class="header-logo">Bezzera</a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+        <div class="menu-head">
+            <span class="menu-logo" aria-hidden="true">Bezzera</span>
+            <button type="button" class="menu-close" aria-label="Menü schliessen">✕</button>
+        </div>
         <ul class="nav-list">
             <li><a href="index.html" class="nav-link" aria-current="page">Start</a></li>
             <li><a href="ueber-mich.html" class="nav-link">Über mich</a></li>
             <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+            <li class="nav-item-mobile"><a href="ueber-mich.html#impressum" class="nav-link">Impressum</a></li>
         </ul>
     </nav>
-    <button type="button" class="theme-toggle" aria-label="Dunkelmodus ein- oder ausschalten"></button>
+
+    <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Dunkelmodus ein- oder ausschalten"></button>
+        <button type="button" class="menu-toggle" aria-label="Menü öffnen" aria-controls="main-nav" aria-expanded="false">
+            <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M0 1.2H22M0 7H22M0 12.8H22" stroke="currentColor" stroke-width="2.4"/></svg>
+        </button>
+    </div>
 </header>
 
 <main>
