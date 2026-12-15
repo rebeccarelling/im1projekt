@@ -80,3 +80,48 @@ if (contactForm && dialog) {
     });
 }
 
+// ===== BURGER-MENÜ (HANDY) =====
+const menuToggle = document.querySelector('.menu-toggle');
+const menuClose = document.querySelector('.menu-close');
+const mainNav = document.getElementById('main-nav');
+
+if (menuToggle && menuClose && mainNav) {
+    // Menü öffnen (true) oder schliessen (false)
+    function setMenu(open) {
+        mainNav.classList.toggle('is-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+
+        if (open) {
+            menuClose.focus();
+        } else {
+            menuToggle.focus();
+        }
+    }
+
+    // Klick auf ☰
+    menuToggle.addEventListener('click', function () {
+        setMenu(true);
+    });
+
+    // Klick auf ✕
+    menuClose.addEventListener('click', function () {
+        setMenu(false);
+    });
+
+    // Klick auf einen Link im Menü schliesst es
+    // (wichtig für «Impressum» auf der Über-mich-Seite: dort bleibt man auf derselben Seite)
+    mainNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            mainNav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+        });
+    });
+
+    // Esc-Taste schliesst das Menü
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && mainNav.classList.contains('is-open')) {
+            setMenu(false);
+        }
+    });
+}
+
