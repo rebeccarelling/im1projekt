@@ -325,7 +325,7 @@
     }
 
     .highlights h2 {
-        font-size: 1.75rem;       /* 28px */
+        font-size: 2.25rem;       /* 36px */
     }
 
     .card-grid {
@@ -346,7 +346,7 @@
     }
 
     .intro h1 {
-        font-size: 2rem;          /* 32px */
+        font-size: 2.75rem;       /* 44px */
     }
 
     .intro-content {
@@ -365,7 +365,7 @@
     }
 
     .why-mitica h2 {
-        font-size: 1.75rem;       /* 28px */
+        font-size: 2.25rem;       /* 36px */
     }
 
     .imprint {
@@ -373,7 +373,7 @@
     }
 
     .imprint h2 {
-        font-size: 2rem;          /* 32px */
+        font-size: 2.75rem;       /* 44px */
     }
 
     .imprint-box {
@@ -390,7 +390,7 @@
     }
 
     .contact h1 {
-        font-size: 2rem;          /* 32px */
+        font-size: 2.75rem;       /* 44px */
     }
 
     .contact-layout {
