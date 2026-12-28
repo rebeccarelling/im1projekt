@@ -50,7 +50,7 @@
     transition: transform 0.2s ease;
 }
 
-.theme-toggle[aria-pressed="true"]::after {
+[data-theme="dark"] .theme-toggle::after {
     transform: translateX(26px);
     background-color: var(--color-text-1);
 }
