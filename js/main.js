@@ -131,6 +131,9 @@ const themeToggle = document.querySelector('.theme-toggle');
 const root = document.documentElement;
 
 if (themeToggle) {
+    // Schalter an die gespeicherte Wahl anpassen (siehe theme.js)
+    themeToggle.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+
     themeToggle.addEventListener('click', function () {
         if (root.dataset.theme === 'dark') {
             root.dataset.theme = 'light';
@@ -139,6 +142,10 @@ if (themeToggle) {
             root.dataset.theme = 'dark';
             themeToggle.setAttribute('aria-pressed', 'true');
         }
+
+        localStorage.setItem('theme', root.dataset.theme);
     });
 }
+
+
 
