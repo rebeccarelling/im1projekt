@@ -72,9 +72,9 @@ img {
 
 /* ===== E-MAIL-LINKS ===== */
 a[href^="mailto:"] {
+    color: inherit;
     overflow-wrap: anywhere;
 }
-
 /* ===== HILFSKLASSEN ===== */
 .visually-hidden {
     position: absolute;
