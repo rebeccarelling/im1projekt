@@ -47,6 +47,12 @@
     height: 24px;
     border-radius: 50%;
     background-color: var(--color-primary);
+    transition: transform 0.2s ease;
+}
+
+.theme-toggle[aria-pressed="true"]::after {
+    transform: translateX(26px);
+    background-color: var(--color-text-1);
 }
 
 /* ===== BURGER-MENÜ ===== */

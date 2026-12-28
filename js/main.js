@@ -125,3 +125,20 @@ if (menuToggle && menuClose && mainNav) {
     });
 }
 
+
+// ===== DARK MODE: SCHALTER =====
+const themeToggle = document.querySelector('.theme-toggle');
+const root = document.documentElement;
+
+if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+        if (root.dataset.theme === 'dark') {
+            root.dataset.theme = 'light';
+            themeToggle.setAttribute('aria-pressed', 'false');
+        } else {
+            root.dataset.theme = 'dark';
+            themeToggle.setAttribute('aria-pressed', 'true');
+        }
+    });
+}
+

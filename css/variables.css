@@ -7,15 +7,6 @@
     --color-text-2: #1E2B3A;
     --color-accent: #FFFFFF;
 
-    /* ===== FARBEN (Dark Mode, aus Figma) ===== */
-    [data-theme="dark"] {
-        --color-primary: #96B5D8;
-        --color-bg-1: #0F1E30;
-        --color-bg-2: #1A2F48;
-        --color-text-1: #F2F2F4;
-        --color-text-2: #B9C7D8;
-        --color-accent: #2A4E78;
-    }
 
     /* Schriften */
     --font-heading: "Praise", cursive;
@@ -23,3 +14,12 @@
 
 }
 
+/* ===== FARBEN (Dark Mode, aus Figma) ===== */
+[data-theme="dark"] {
+    --color-primary: #96B5D8;
+    --color-bg-1: #0F1E30;
+    --color-bg-2: #1A2F48;
+    --color-text-1: #F2F2F4;
+    --color-text-2: #B9C7D8;
+    --color-accent: #2A4E78;
+}
