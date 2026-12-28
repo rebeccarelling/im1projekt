@@ -97,6 +97,12 @@
     letter-spacing: 0;
     color: var(--color-text-1);
     text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+@media (hover: hover) {
+    .footer-logo:hover {
+        opacity: 0.7;
+    }
 }
 
 .footer-logo-subtitle {
